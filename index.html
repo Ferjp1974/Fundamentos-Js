@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos de JS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <h1>Fundamentos de JavaScript</h1>
+    <ul>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Data_structures" target="_blank">
+                Variables y tipos de datos
+            </a>
+            <pre><code>let nombre = "Ana"; // string
+let edad = 25; // number
+const esEstudiante = true; // boolean</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Expressions_and_Operators" target="_blank">
+                Operadores
+            </a>
+            <pre><code>let suma = 5 + 3; // 8
+let esMayor = edad > 18; // true</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Control_flow_and_error_handling" target="_blank">
+                Estructuras de control (if, else, switch)
+            </a>
+            <pre><code>if (edad >= 18) {
+  console.log("Mayor de edad");
+} else {
+  console.log("Menor de edad");
+}</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Loops_and_iteration" target="_blank">
+                Bucles (for, while)
+            </a>
+            <pre><code>for (let i = 0; i &lt; 3; i++) {
+  console.log(i);
+}</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Functions" target="_blank">
+                Funciones
+            </a>
+            <pre><code>function saludar(nombre) {
+  return "Hola, " + nombre;
+}</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Working_with_Objects" target="_blank">
+                Objetos y arreglos
+            </a>
+            <pre><code>let persona = { nombre: "Ana", edad: 25 };
+let numeros = [1, 2, 3, 4];</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/Events" target="_blank">
+                Eventos
+            </a>
+            <pre><code>document.getElementById("enlaceButton").onclick = function() {
+  alert("¡Botón presionado!");
+};</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/API/Document_Object_Model" target="_blank">
+                Manejo del DOM
+            </a>
+            <pre><code>document.querySelector("h1").textContent = "Nuevo título";</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Functions/Arrow_functions" target="_blank">
+                Funciones flecha
+            </a>
+            <pre><code>const sumar = (a, b) => a + b;</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Using_promises" target="_blank">
+                Callbacks y promesas
+            </a>
+            <pre><code>setTimeout(() => { console.log("Hola"); }, 1000);
+
+let promesa = new Promise((resolve) => resolve("Listo"));</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes" target="_blank">
+                Clases
+            </a>
+            <pre><code>class Animal {
+  constructor(nombre) {
+    this.nombre = nombre;
+  }
+}</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Modules" target="_blank">
+                Módulos
+            </a>
+            <pre><code>// exportar
+export function saludar() { ... }
+// importar
+import { saludar } from './modulo.js';</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/JSON" target="_blank">
+                JSON y almacenamiento local
+            </a>
+            <pre><code>let obj = { x: 1 };
+localStorage.setItem("datos", JSON.stringify(obj));</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Control_flow_and_error_handling#manejo_de_excepciones" target="_blank">
+                Manipulación de errores (try, catch)
+            </a>
+            <pre><code>try {
+  throw new Error("Error!");
+} catch (e) {
+  console.log(e.message);
+}</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment" target="_blank">
+                Desestructuración
+            </a>
+            <pre><code>const persona = { nombre: "Ana", edad: 25 };
+const { nombre, edad } = persona;</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Spread_syntax" target="_blank">
+                Spread y Rest
+            </a>
+            <pre><code>const arr = [1, 2, 3];
+const copia = [...arr];
+function suma(...nums) { return nums.reduce((a, b) => a + b); }</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Set" target="_blank">
+                Set y Map
+            </a>
+            <pre><code>const set = new Set([1, 2, 2, 3]);
+const map = new Map([["a", 1], ["b", 2]]);</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/async_function" target="_blank">
+                Async/Await
+            </a>
+            <pre><code>async function ejemplo() {
+  return await Promise.resolve("Hecho");
+}</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Date" target="_blank">
+                Manipulación de fechas
+            </a>
+            <pre><code>const hoy = new Date();
+console.log(hoy.toLocaleDateString());</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Regular_Expressions" target="_blank">
+                Expresiones regulares
+            </a>
+            <pre><code>const regex = /\d+/;
+console.log(regex.test("abc123"));</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/API/Fetch_API" target="_blank">
+                Fetch API y AJAX
+            </a>
+            <pre><code>fetch('https://api.example.com/datos')
+  .then(res => res.json())
+  .then(data => console.log(data));</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Template_literals" target="_blank">
+                Plantillas literales
+            </a>
+            <pre><code>const nombre = "Ana";
+console.log(`Hola, ${nombre}`);</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Closures" target="_blank">
+                Scope y closures
+            </a>
+            <pre><code>function exterior() {
+  let x = 10;
+  function interior() {
+    return x;
+  }
+  return interior;
+}</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Glossary/Hoisting" target="_blank">
+                Hoisting
+            </a>
+            <pre><code>console.log(a); // undefined
+var a = 5;</code></pre>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Strict_mode" target="_blank">
+                Strict mode
+            </a>
+            <pre><code>'use strict';
+x = 3.14; // Error: x no está definida</code></pre>
+        </li>
+    </ul>
+    <button id="enlaceButton">Ir a la documentación oficial</button>
+</header>
+
+<script>
+    document.getElementById('enlaceButton').onclick = function() {
+        window.open('https://developer.mozilla.org/es/docs/Web/JavaScript', '_blank');
+    };
+</script>
+
+</body>
+</html>
